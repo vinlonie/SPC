@@ -1,0 +1,9 @@
+Experiment No: Practical 16
+
+Aim: Write a program to print the following patterns: (a) left-aligned right triangle of stars and (b) right-aligned right triangle of stars.
+
+
+Concepts Covered:
+- Nested for loops (outer loop for rows, inner loop for columns)
+- Left-aligned star printing based on current row index
+- Right-aligned star printing using leading whitespace loops

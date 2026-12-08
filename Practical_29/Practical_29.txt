@@ -1,0 +1,10 @@
+Experiment No: Practical 29
+
+Aim: Implement a C program to store the information of five employees using both concepts: array of structure and array within structure.
+
+
+Concepts Covered:
+- Defining structures containing internal arrays (monthly_pay[3])
+- Creating an array of structures (team[3])
+- Two-level member indexing: team[k].monthly_pay[0]
+- Storing and displaying nested record data

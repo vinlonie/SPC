@@ -1,0 +1,10 @@
+Experiment No: Practical 19
+
+Aim: Write a program to display prime numbers between two intervals using a user-defined function.
+
+
+Concepts Covered:
+- Modular programming with a custom function (checkPrimeNumber)
+- Boolean return logic (1 for prime, 0 for composite)
+- Optimized trial division checking up to sqrt(num) (div * div <= num)
+- Looping across an interval and filtering values with function calls

@@ -1,0 +1,9 @@
+Experiment No: Practical 23
+
+Aim: Write a program to find all duplicate elements in a given array of integers.
+
+
+Concepts Covered:
+- 1D array linear traversal
+- Nested loop comparison (comparing each element against subsequent items)
+- Detecting matching duplicate values and preventing redundant checks

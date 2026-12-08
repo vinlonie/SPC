@@ -1,0 +1,9 @@
+Experiment No: Practical 25
+
+Aim: Use the 2D array concept to find the transpose of a matrix.
+
+
+Concepts Covered:
+- 2D matrix structure and dimension inversion (2x3 to 3x2)
+- Swapping row and column access indices during printing (grid[r][c] to grid[c][r])
+- Visualizing rectangular matrix transposition

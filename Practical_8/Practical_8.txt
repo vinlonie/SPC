@@ -1,0 +1,10 @@
+Experiment No: Practical 8
+
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+
+Concepts Covered:
+- Conditional (ternary) operator (? :)
+- Nested ternary expressions to compare three values
+- Explicit type casting ((float)total / count)
+- Preventing unintended integer division truncation

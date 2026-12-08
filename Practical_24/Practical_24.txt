@@ -1,0 +1,9 @@
+Experiment No: Practical 24
+
+Aim: Create a program to multiply two matrices using multi-dimensional (2D) arrays.
+
+
+Concepts Covered:
+- 2D array indexing and initial state resetting
+- Triple-nested loops for matrix multiplication (rows, columns, dot product sum)
+- Formatted tabular matrix display

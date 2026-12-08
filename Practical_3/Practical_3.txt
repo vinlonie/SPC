@@ -1,0 +1,10 @@
+Experiment No: Practical 3
+
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+
+Concepts Covered:
+- Symbolic constants using #define (PI 3.14)
+- Function-like parameterized macros for area calculation
+- Floating-point formatting (%.2f)
+- Verification that commented-out code is skipped by the preprocessor

@@ -1,0 +1,9 @@
+Experiment No: Practical 13
+
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+
+Concepts Covered:
+- Digit extraction and counting using while loop
+- Mathematical reversal logic: (reversed * 10) + last_digit
+- Temporary variable usage to preserve the original integer value

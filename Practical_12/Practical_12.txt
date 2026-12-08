@@ -1,0 +1,10 @@
+Experiment No: Practical 12
+
+Aim: Create a program to check whether a number is Armstrong or not using for loop.
+
+
+Concepts Covered:
+- Loop-based number decomposition using for loop
+- Extracting individual digits with modulo 10 (% 10)
+- Truncating processed digits using integer division (/ 10)
+- Summing cubes of digits and conditional comparison

@@ -1,0 +1,9 @@
+Experiment No: Practical 28
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+
+Concepts Covered:
+- Modeling mathematical pairs (real and imaginary parts) using a struct
+- Adding two complex structures independently (real + real, imag + imag)
+- Printing complex numbers in standard format (a + bi)

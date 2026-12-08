@@ -1,0 +1,11 @@
+Experiment No: Practical 30
+
+Aim: Write a menu-driven program to show the use of built-in string functions like strlen, strcat, strcpy, strcmp, and string reversal (strrev).
+
+
+Concepts Covered:
+- String handling library functions (<string.h>)
+- String length calculation with strlen()
+- Safe string copying with strcpy()
+- String concatenation with strcat()
+- Lexicographical string comparison with strcmp()

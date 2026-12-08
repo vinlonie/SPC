@@ -1,0 +1,9 @@
+Experiment No: Practical 22
+
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+
+Concepts Covered:
+- 1D array traversal to compute sum, average, maximum, and minimum
+- 2D array representation for matrices
+- Matrix addition using row-and-column nested for loops

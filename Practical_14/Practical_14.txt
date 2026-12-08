@@ -1,0 +1,9 @@
+Experiment No: Practical 14
+
+Aim: Implement a program to generate the Fibonacci series.
+
+
+Concepts Covered:
+- Iterative Fibonacci sequence generation
+- Two-term shifting logic (f1 = f2; f2 = f3)
+- Sequential term calculation using a for loop

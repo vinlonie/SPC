@@ -1,0 +1,9 @@
+Experiment No: Practical 27
+
+Aim: Create a program to add two distances in feet and inches using the concept of structures.
+
+
+Concepts Covered:
+- Representing composite physical measurements using a structure
+- Memberwise addition of structure variables
+- Normalizing measurements: converting 12 or more inches into additional feet

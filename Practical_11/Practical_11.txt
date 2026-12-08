@@ -1,0 +1,9 @@
+Experiment No: Practical 11
+
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+
+
+Concepts Covered:
+- Entry-controlled looping using the while construct
+- Loop counter initialization, testing, and incrementing
+- Value accumulation using a running sum variable

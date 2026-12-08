@@ -1,0 +1,10 @@
+Experiment No: Practical 26
+
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+
+
+Concepts Covered:
+- Defining user-defined record types using struct
+- Creating an array of structures to hold multiple student records
+- Accessing structure members using the member access dot (.) operator
+- Formatted tabular record output using string padding (%-8s)

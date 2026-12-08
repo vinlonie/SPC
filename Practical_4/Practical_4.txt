@@ -1,0 +1,10 @@
+Experiment No: Practical 4
+
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+
+Concepts Covered:
+- User input handling using scanf() with the address-of operator (&)
+- Character array (string) input with %s format specifier
+- Arithmetic calculations for total and average marks
+- Clean formatted table-like output layout using printf()

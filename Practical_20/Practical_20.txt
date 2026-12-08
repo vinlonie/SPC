@@ -1,0 +1,10 @@
+Experiment No: Practical 20
+
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+
+Concepts Covered:
+- Pass-by-value with return value (iterative factorial calculation)
+- Pass-by-reference using pointers (*val1, *val2)
+- In-place swapping of two variables using address-of (&) and dereference (*)
+- Function prototyping, parameter passing, and modular design

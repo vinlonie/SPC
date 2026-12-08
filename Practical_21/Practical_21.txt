@@ -1,0 +1,10 @@
+Experiment No: Practical 21
+
+Aim: Experiment with auto, static, register, and extern storage class variables.
+
+
+Concepts Covered:
+- Storage classes: auto, static, register, and extern
+- Lifetime vs. scope of static variables across multiple function calls
+- Fast access request for loop counters using register
+- Accessing global scope definitions using extern

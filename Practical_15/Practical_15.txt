@@ -1,0 +1,9 @@
+Experiment No: Practical 15
+
+Aim: Write programs using switch case statement: (i) To check that an input alphabet is vowel or consonant, (ii) To check whether a number is positive, negative or zero.
+
+
+Concepts Covered:
+- Multi-label switch cases (grouping uppercase and lowercase vowels)
+- Expression evaluation within switch arguments
+- Branching based on integer evaluation outcomes (+1, -1, 0)

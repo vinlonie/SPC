@@ -1,0 +1,9 @@
+Experiment No: Practical 17
+
+Aim: Write a program to print the 6x6 multiplication table number pattern.
+
+
+Concepts Covered:
+- Two-dimensional iteration using nested for loops
+- Row-by-column product calculation (row * col)
+- Right-aligned tabular formatting using %4d in printf()

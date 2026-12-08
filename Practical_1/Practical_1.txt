@@ -1,0 +1,10 @@
+Experiment No: Practical 1
+
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+
+Concepts Covered:
+- Basic C program skeleton and main() entry point
+- Preprocessor directives (#include <stdio.h>)
+- Standard output display using printf()
+- Compiling and executing C programs via terminal (GCC)

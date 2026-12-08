@@ -1,0 +1,10 @@
+Experiment No: Practical 10
+
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+
+Concepts Covered:
+- Multi-branch decision making using an else-if ladder
+- Range-based grade categorization
+- Character-based switch-case statements
+- Case breaks and default remark handling

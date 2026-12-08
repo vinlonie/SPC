@@ -1,0 +1,9 @@
+Experiment No: Practical 18
+
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+
+Concepts Covered:
+- Generating sequence series with a step loop
+- Loop incrementing by step 2 for even number summation
+- Loop control statements: continue (skip iteration) and break (terminate loop)

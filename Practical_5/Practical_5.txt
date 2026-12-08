@@ -1,0 +1,10 @@
+Experiment No: Practical 5
+
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+
+Concepts Covered:
+- Declaring and initializing int, float, and char data types
+- Constant declaration using the const keyword
+- Variable naming conventions (snake_case)
+- Scope resolution: global variables vs. local inner block variables
